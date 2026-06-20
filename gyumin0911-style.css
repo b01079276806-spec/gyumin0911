@@ -1,0 +1,4 @@
+body { font-family: sans-serif; text-align: center; padding: 20px; }
+nav { margin-bottom: 20px; }
+button { padding: 10px 20px; cursor: pointer; }
+#board { border: 1px solid #ccc; padding: 20px; margin-top: 20px; }
